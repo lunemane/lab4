@@ -5,10 +5,10 @@ TARGET = task1
 all: $(TARGET)
 
 $(TARGET): main.o
-  $(CC) $(CFLAGS) main.o -o $(TARGET)
+	$(CC) $(CFLAGS) main.o -o $(TARGET)
 
 main.o: main.c
-  $(CC) $(CFLAGS) -c main.c
+	$(CC) $(CFLAGS) -c main.c
 
 clean:
-  rm -f *.o $(TARGET)
+	rm -f *.o $(TARGET)
